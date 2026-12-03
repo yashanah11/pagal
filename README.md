@@ -17,4 +17,5 @@ a. create a basic jenkin pipeline job for studebt portal application.
 b.configure a declariative pipline using jenkinsfile using suitable such as bulid and test 
 c. excute the pipline and verify its successful complatation
 
-2.D
+2.Dockerfile and image creatation
+a.create a dockerfile for the student portal application 
