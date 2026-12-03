@@ -37,6 +37,9 @@ a. set up the local kubernetees cluster using minikube.
 b.deploy the student portal applictation using docker image created eariler
 c. verifity the status of the pods and deployment using kubectl commonds 
 
+
+
+
 Q6.Kubernete Service and application verification
 
 a.create a kubernestes service to expose the deployment student portal applicattion
