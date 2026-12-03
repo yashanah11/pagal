@@ -10,7 +10,11 @@ using meaningful names for the jenkins job, docker image and kubernertes resourc
 deomnstrage the successful excutation  of the task 
 
 
-belos task need to be complate 
+below task need to be complate 
+
 1.Jenkins job and ci/cd pipline 
 a. create a basic jenkin pipeline job for studebt portal application.
-b.
+b.configure a declariative pipline using jenkinsfile using suitable such as bulid and test 
+c. excute the pipline and verify its successful complatation
+
+2.D
