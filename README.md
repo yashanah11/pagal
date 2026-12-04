@@ -9,5 +9,8 @@ Q1.Amzone ec2 instance cretion
 GLA university requires a linux-based virtual server to host its student content portal
 requrement:
 a.launch an amzone ec2 instance using suitable linux-based ami
+b.slect an instance type according to you 
+c.configre a key pair
+d.create and configure a security group with approprite ssh and https
 
 
